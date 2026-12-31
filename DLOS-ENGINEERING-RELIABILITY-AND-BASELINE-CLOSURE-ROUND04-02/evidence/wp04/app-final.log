@@ -1,0 +1,111 @@
+  [语音] ASR：online
+  [语音] TTS：pywin32 / Microsoft Huihui Desktop - Chinese (Simplified)
+  [语音] 离线唤醒：ok · 4 个词
+  [语音] 采集：remote · 模式：vad · 唤醒词：贾维斯/小贾/回声/艾可/Echo
+  [警告] 审计链校验未通过：第 104 行的 prev 与上一条不衔接（中间有记录被删或换序）
+==============================================================
+  JARVIS 0.35.8  ·  全本地 · 潮汐主题 · 独立复核 · 防篡改审计 · 可撤销
+==============================================================
+  界面地址 : http://127.0.0.1:8765/
+  进程模型 : 单进程（Core 自己管模型）
+  推理后端 : llamacpp-server  (子进程托管 · 端口 57943)
+  模型角色 : chat / extract
+             · Qwen3-8B               chat/extract
+  已加载   : Qwen3-8B-Q4_K_M.gguf  ctx=32768  ngl=99
+  模型目录 : E:\Jarvis\models  (2 个)
+  数据目录 : E:\Jarvis\data
+  身份状态 : 已初始化
+  解锁策略 : password  (只验密码)
+  动作数量 : 19
+==============================================================
+  按 Ctrl+C 退出
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57941)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57947)
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\app.py", line 742, in do_GET
+    self._send(200, html.encode("utf-8"), "text/html; charset=utf-8")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\app.py", line 653, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+----------------------------------------
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\app.py", line 742, in do_GET
+    self._send(200, html.encode("utf-8"), "text/html; charset=utf-8")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\app.py", line 653, in _send
+    self.wfile.write(body)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+  [语音] ASR：online
+  [语音] TTS：pywin32 / Microsoft Huihui Desktop - Chinese (Simplified)
+  [语音] 离线唤醒：ok · 4 个词
+  [语音] 采集：remote · 模式：vad · 唤醒词：贾维斯/小贾/回声/艾可/Echo
+  [警告] 审计链校验未通过：第 104 行的 prev 与上一条不衔接（中间有记录被删或换序）
+==============================================================
+  [错误] 无法监听端口 8765：[WinError 10048] 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+         端口可能已被占用 —— 是不是已经有一个 Jarvis 在运行？
+         换一个端口：--port 8766
+==============================================================
+  [语音] ASR：online
+  [语音] TTS：pywin32 / Microsoft Huihui Desktop - Chinese (Simplified)
+  [语音] 离线唤醒：ok · 4 个词
+  [语音] 采集：remote · 模式：vad · 唤醒词：贾维斯/小贾/回声/艾可/Echo
+  [警告] 审计链校验未通过：第 104 行的 prev 与上一条不衔接（中间有记录被删或换序）
+  [推理] 接管已在运行的 llama-server（pid 26724，端口 57943）
+==============================================================
+  JARVIS 0.35.8  ·  全本地 · 潮汐主题 · 独立复核 · 防篡改审计 · 可撤销
+==============================================================
+  界面地址 : http://127.0.0.1:8765/
+  进程模型 : 单进程（Core 自己管模型）
+  推理后端 : llamacpp-server  (接管既有进程 · 端口 57943)
+  模型角色 : chat / extract
+             · Qwen3-8B               chat/extract
+  已加载   : Qwen3-8B-Q4_K_M.gguf  ctx=32768  ngl=99
+  模型目录 : E:\Jarvis\models  (2 个)
+  数据目录 : E:\Jarvis\data
+  身份状态 : 已初始化
+  解锁策略 : password  (只验密码)
+  动作数量 : 19
+==============================================================
+  按 Ctrl+C 退出

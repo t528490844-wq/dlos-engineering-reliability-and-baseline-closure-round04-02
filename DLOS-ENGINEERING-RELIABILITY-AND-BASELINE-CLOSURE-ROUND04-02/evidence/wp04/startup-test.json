@@ -1,0 +1,124 @@
+{
+  "schema": "dlos.round04-02.wp04-startup.v1",
+  "captured_local": "2026-12-31T21:34:20.131580+08:00",
+  "test_copy_head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+  "python": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "port": 8765,
+  "checks": {
+    "static_entries": {
+      "Jarvis.bat": "@echo off\nchcp 65001 >nul\ncd /d \"%~dp0\"\nwhere python >nul 2>nul\nif errorlevel 1 (\n  echo [错误] 未找到 python，请先安装 Python 3.11+\n  pause\n  exit /b 1\n)\npython app.py %*\nif errorlevel 1 pause",
+      "app.py": "\"\"\"Jarvis 桌面应用入口。\n\n默认是**单进程**：Core 自己加载模型，一切在一个进程里。\n这是兜底路径 —— 调试、排障、或者机器上只想跑一个进程时用它。\n\n用法：\n    python app.py                       单进程启动\n    python app.py --no-browser          只起服务（调试 / 自动化测试用）\n    python app.py --port 8765           指定端口\n    python app.py --inference URL       改用分离模式，连到指定的推理服务\n\n分离模式的正式入口是 `core_main.py`（Core 进程）与 `supervisor.py`（启动器）。\n代码在 C 盘，模型/数据/依赖在 E 盘 —— 见 config.toml 的 [paths]。\n\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport sys\nfrom pathlib import Path\n\nROOT = Path(__file__).resolve().parent\nsys.path.insert(0, str(ROOT))\n\n# 启动器（launch.pyw）会 `import app` 然后调 open_window，所以这个名字\n# 必须还能从这里取到 —— 实现搬去了 jarvis/entry.py，这里只是重新导出。\nfrom jarvis.entry import open_window, run  # noqa: E402,F401\n\n\ndef main() -> int:\n    ap = argparse.ArgumentParser(description=\"J",
+      "launch.pyw_running_marker": "<title>Jarvis</title>",
+      "index_html_title": "回声 · Digital Life OS",
+      "page_for_paths": [
+        "/",
+        "/index.html",
+        "/life",
+        "/life.html",
+        "/presence",
+        "/presence.html"
+      ]
+    },
+    "desktop_shortcut": {
+      "path": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis.lnk",
+      "exists": true,
+      "bytes": 2453,
+      "mtime": "2026-12-05T12:35:25.647735",
+      "target": "NOT_VERIFIABLE (COM/WScript.Shell blocked by security policy; no safe read performed)"
+    },
+    "port_8765_free_before": true,
+    "first_launch": {
+      "pid": 30688,
+      "server_alive": true,
+      "startup_wait_s": 10.21,
+      "port_open": true
+    },
+    "routes": {
+      "/": {
+        "http_status": 200,
+        "bytes": 22905,
+        "sha256": "6bb1e7bd7cace978080b74af847c11c21e88be493bead1abef6cbf593e1ce4be",
+        "title": "回声 · Digital Life OS",
+        "byte_identical_to_head_index_html": true
+      },
+      "/index.html": {
+        "http_status": 200,
+        "bytes": 22905,
+        "sha256": "6bb1e7bd7cace978080b74af847c11c21e88be493bead1abef6cbf593e1ce4be",
+        "title": "回声 · Digital Life OS",
+        "byte_identical_to_head_index_html": true
+      },
+      "/life": {
+        "http_status": 200,
+        "bytes": 22905,
+        "sha256": "6bb1e7bd7cace978080b74af847c11c21e88be493bead1abef6cbf593e1ce4be",
+        "title": "回声 · Digital Life OS",
+        "byte_identical_to_head_index_html": true
+      },
+      "/life.html": {
+        "http_status": 200,
+        "bytes": 22905,
+        "sha256": "6bb1e7bd7cace978080b74af847c11c21e88be493bead1abef6cbf593e1ce4be",
+        "title": "回声 · Digital Life OS",
+        "byte_identical_to_head_index_html": true
+      },
+      "/presence": {
+        "http_status": 200,
+        "bytes": 22905,
+        "sha256": "6bb1e7bd7cace978080b74af847c11c21e88be493bead1abef6cbf593e1ce4be",
+        "title": "回声 · Digital Life OS",
+        "byte_identical_to_head_index_html": true
+      },
+      "/presence.html": {
+        "http_status": 200,
+        "bytes": 22905,
+        "sha256": "6bb1e7bd7cace978080b74af847c11c21e88be493bead1abef6cbf593e1ce4be",
+        "title": "回声 · Digital Life OS",
+        "byte_identical_to_head_index_html": true
+      }
+    },
+    "running_detection_on_live_server": {
+      "expected_marker": [
+        "端口上是不是 Jarvis 本身。只看端口占用不够——别的程序也会占 8765。",
+        "http://127.0.0.1:",
+        "/",
+        1.5,
+        [
+          "timeout"
+        ],
+        "<title>Jarvis</title>",
+        4096,
+        "utf-8",
+        "ignore",
+        null,
+        false
+      ],
+      "actual_return": false,
+      "conclusion": "CONFIRMED_FALSE_NEGATIVE"
+    },
+    "duplicate_launch": {
+      "exit_code": 3,
+      "stdout": "",
+      "stderr": "",
+      "new_log_excerpt": "",
+      "first_server_still_alive": true,
+      "modal_dialog_shimmed": "ctypes.windll.user32.MessageBoxW -> no-op (test harness only; no production change)"
+    },
+    "log_after_duplicate": "evidence/wp04/app-after-duplicate.log",
+    "shutdown": {
+      "http_status": 404,
+      "response": "{\"error\": \"not found\"}",
+      "launch_process_exit_code": 1,
+      "port_open_after": false
+    },
+    "log_after_shutdown": "evidence/wp04/app-after-shutdown.log",
+    "restart_after_shutdown": {
+      "pid": 24380,
+      "server_alive": true,
+      "startup_wait_s": 3.79,
+      "shutdown_status": 404,
+      "port_open_after": false
+    },
+    "log_final": "evidence/wp04/app-final.log"
+  }
+}

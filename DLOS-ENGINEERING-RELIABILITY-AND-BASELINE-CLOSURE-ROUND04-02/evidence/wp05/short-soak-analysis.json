@@ -1,0 +1,116 @@
+{
+  "schema": "dlos.round04-02.wp05-short-observation.v1",
+  "status": "SHORT_OBSERVATION_ONLY_NOT_8H_CYCLE",
+  "duration_s": 362.5,
+  "head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+  "meta": {
+    "ts": "2026-12-31 21:37:53",
+    "mode": "app",
+    "hours": 0.1,
+    "port": 9342,
+    "profile": "jarvis-leak-r402",
+    "url": "http://127.0.0.1:8843/?space=presence&t=1798724270532",
+    "viewport": [
+      1440,
+      900
+    ],
+    "gpu": "ANGLE (AMD, AMD Radeon RX 9070 XT (0x00007550) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "headless": true,
+    "root_pid": 21436,
+    "gpu_pid": 25088
+  },
+  "end": {
+    "t": 362.5,
+    "ts": "2026-12-31 21:43:58",
+    "frames": 21874,
+    "sum_ms": 365130.7,
+    "hitches": 109,
+    "samples": 182,
+    "errs": 0
+  },
+  "page_samples_count": 182,
+  "scene_switches": 14,
+  "states_visited": [
+    "DORMANT",
+    "LISTENING",
+    "MORPHING",
+    "PRESENTATION",
+    "SPEAKING"
+  ],
+  "forms_visited": [
+    "abstract_humanoid",
+    "energy_core",
+    "hologram_array",
+    "nebula",
+    "ring_ribbon:ribbon",
+    "ring_ribbon:ring",
+    "stardust"
+  ],
+  "fps": {
+    "min": 57.4,
+    "median": 60.0,
+    "max": 61.3
+  },
+  "js_heap_mb": {
+    "first": 42.7,
+    "last": 43.2,
+    "min": 40.79,
+    "max": 43.47
+  },
+  "dom_nodes": {
+    "first": 552,
+    "last": 657
+  },
+  "renderer_info_memory": {
+    "geometries": {
+      "first": 4,
+      "last": 4,
+      "max": 4
+    },
+    "textures": {
+      "first": 15,
+      "last": 15,
+      "max": 15
+    },
+    "programs": {
+      "first": 14,
+      "last": 14,
+      "max": 14
+    }
+  },
+  "draw_calls": {
+    "first": 19,
+    "max": 19
+  },
+  "proc_samples": [
+    {
+      "t_s": 0.0,
+      "ts": "2026-12-31 21:37:58",
+      "gpu_dedicated_mb": 384.4,
+      "renderer_private_main_mb": 96.2,
+      "renderer_ws_main_mb": 156.9,
+      "renderer_private_all_sum_mb": 272.4,
+      "browser_private_mb": 56.3,
+      "gpu_process_private_mb": 565.0
+    },
+    {
+      "t_s": 301.9,
+      "ts": "2026-12-31 21:43:00",
+      "gpu_dedicated_mb": 370.7,
+      "renderer_private_main_mb": 111.9,
+      "renderer_ws_main_mb": 168.9,
+      "renderer_private_all_sum_mb": 129.8,
+      "browser_private_mb": 56.8,
+      "gpu_process_private_mb": 484.1
+    }
+  ],
+  "renderer_private_main_delta_mb": 15.7,
+  "gpu_dedicated_delta_mb": -13.7,
+  "metrics_not_collected_in_short_run": [
+    "ArrayBuffer / SharedArrayBuffer 分项（页面采样器未采集）",
+    "GPU Buffer 与纹理资源分项（仅 renderer.info.memory 的 geo/tex/prog 计数，无字节数）",
+    "8h 稳态/过渡/清场阶段差异（短时观察无清场阶段）",
+    "采样器自身误差对照（未跑 blank 对照周期）"
+  ],
+  "conclusion": "SHORT_OBSERVATION_COMPLETED; 3x8h NOT_EXECUTED; no 8h leak slope inferred."
+}

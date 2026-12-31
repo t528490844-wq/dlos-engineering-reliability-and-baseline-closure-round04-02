@@ -1,0 +1,285 @@
+{
+  "schema": "dlos.round04-02.wp01-identity.v1",
+  "captured_local": "2026-12-31T21:27:23.088337+08:00",
+  "captured_utc": "2026-12-31T13:27:23.088403+00:00",
+  "baseline_expected_head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+  "source_active_workspace": {
+    "head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+    "branch": "master",
+    "head_subject": "docs: establish 《Digital Life OS：曙光计划——数字生命承载环境总纲》 as project highest vision; add pointers in README and ENGINEERING_RULES (vision / red lines / frozen definitions in parallel; no code changes, no tag)",
+    "head_date": "2026-12-19 17:54:50 +0800",
+    "tracked_count": 709,
+    "tracked_diff_bytes": 0,
+    "staged_diff_bytes": 0,
+    "untracked_count": 5172,
+    "version_string": "0.35.8"
+  },
+  "independent_test_copy": {
+    "head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+    "branch": "master",
+    "head_subject": "docs: establish 《Digital Life OS：曙光计划——数字生命承载环境总纲》 as project highest vision; add pointers in README and ENGINEERING_RULES (vision / red lines / frozen definitions in parallel; no code changes, no tag)",
+    "head_date": "2026-12-19 17:54:50 +0800",
+    "tracked_count": 709,
+    "tracked_diff_bytes": 0,
+    "staged_diff_bytes": 0,
+    "untracked_count": 0,
+    "version_string": "0.35.8"
+  },
+  "tags": {
+    "v0.34-baseline": "7fce9bb2e0b910c78f0a493c2de48b7df13f3754",
+    "v0.35-s1": "46d12f2f2002b7e89f96226dc0d868287420a269",
+    "v0.35-s1.5": "d23450333bed055e8e200314679efc221f0395f2",
+    "v0.35-s1.5-rework": "2cbadd0f6a914d535570a6435e083a85ef128a6d",
+    "v0.35-s1.5-rework-r1": "53e5432d4d818cfebf310abe3e1cce4d91dc1c85",
+    "v0.35-s1.6-reserve": "2aa84363e3efa7125ce866f82894c96462ced4eb",
+    "v0.35.6": "2a51113230905a944e6acb685afe0eb615f91c4e",
+    "v0.35.7": "7a6cc5f7b539e99ca1d25cc4a80708d79e3a3d98",
+    "v0.35.8": "6be35dc0552ed5daf01a59b7eec2023b00fc3d7f"
+  },
+  "untracked_top_level_distribution": {
+    "deliver": 4483,
+    "\"deliver": 684,
+    "q12": 4,
+    "tests": 1
+  },
+  "untracked_total": 5172,
+  "key_files": {
+    "jarvis/ui/echo.js": {
+      "source_bytes": 72356,
+      "source_sha256": "5cc2aa45c20a2bb76c5b3ecc6e9451b793bcdb0a905671c6afa65518afeb2833",
+      "copy_bytes": 72356,
+      "copy_sha256": "5cc2aa45c20a2bb76c5b3ecc6e9451b793bcdb0a905671c6afa65518afeb2833",
+      "head_blob_sha256": "5cc2aa45c20a2bb76c5b3ecc6e9451b793bcdb0a905671c6afa65518afeb2833",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/ui/stage.js": {
+      "source_bytes": 22454,
+      "source_sha256": "3a630958c7fee05675c4d5d62bfb1a0cc29f57520da54244a596c42b661c878a",
+      "copy_bytes": 21897,
+      "copy_sha256": "522ca939cbd533dfb4d86746dacec3cde6e1dac46ed5dcad6fe6e2a26b6bf4dd",
+      "head_blob_sha256": "522ca939cbd533dfb4d86746dacec3cde6e1dac46ed5dcad6fe6e2a26b6bf4dd",
+      "byte_identical": false,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/ui/index.html": {
+      "source_bytes": 22905,
+      "source_sha256": "6bb1e7bd7cace978080b74af847c11c21e88be493bead1abef6cbf593e1ce4be",
+      "copy_bytes": 22905,
+      "copy_sha256": "6bb1e7bd7cace978080b74af847c11c21e88be493bead1abef6cbf593e1ce4be",
+      "head_blob_sha256": "6bb1e7bd7cace978080b74af847c11c21e88be493bead1abef6cbf593e1ce4be",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/ui/app.js": {
+      "source_bytes": 71322,
+      "source_sha256": "544e5b1dc6cec22fd569e447625c1a3ac191c3da84f4d0d507e0439402e964ca",
+      "copy_bytes": 69475,
+      "copy_sha256": "2e4b66547a19d7fc2a2fc23142b8589f62aa61ddb22fc0986ea34fccd06051d4",
+      "head_blob_sha256": "2e4b66547a19d7fc2a2fc23142b8589f62aa61ddb22fc0986ea34fccd06051d4",
+      "byte_identical": false,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/ui/rings.js": {
+      "source_bytes": 10717,
+      "source_sha256": "4280e1d352562f6327b74bb365b2ec8eafa58670c382d9122621736b2038e6f2",
+      "copy_bytes": 10717,
+      "copy_sha256": "4280e1d352562f6327b74bb365b2ec8eafa58670c382d9122621736b2038e6f2",
+      "head_blob_sha256": "4280e1d352562f6327b74bb365b2ec8eafa58670c382d9122621736b2038e6f2",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/ui/holo.js": {
+      "source_bytes": 11114,
+      "source_sha256": "1c290e03c20096c31c6f55209565fb2d2a5d06ef322845fee506aa3a958d0179",
+      "copy_bytes": 11114,
+      "copy_sha256": "1c290e03c20096c31c6f55209565fb2d2a5d06ef322845fee506aa3a958d0179",
+      "head_blob_sha256": "1c290e03c20096c31c6f55209565fb2d2a5d06ef322845fee506aa3a958d0179",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/ui/shapes/index.js": {
+      "source_bytes": 2577,
+      "source_sha256": "b6d40cf46c616f4aa40d47924a702993d771e6d74b767dbd1fdb3d91ed8d192d",
+      "copy_bytes": 2577,
+      "copy_sha256": "b6d40cf46c616f4aa40d47924a702993d771e6d74b767dbd1fdb3d91ed8d192d",
+      "head_blob_sha256": "b6d40cf46c616f4aa40d47924a702993d771e6d74b767dbd1fdb3d91ed8d192d",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/ui/shapes/abstract_humanoid.js": {
+      "source_bytes": 32060,
+      "source_sha256": "144ab6dfb23a910e71452cde5ae500059bca428c241547ae5620490a1ed74092",
+      "copy_bytes": 32060,
+      "copy_sha256": "144ab6dfb23a910e71452cde5ae500059bca428c241547ae5620490a1ed74092",
+      "head_blob_sha256": "144ab6dfb23a910e71452cde5ae500059bca428c241547ae5620490a1ed74092",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/server/app.py": {
+      "source_bytes": 80427,
+      "source_sha256": "0112b163ba0a50e7af3ddabc97843f552f60d4e22b946fd491e6414259139934",
+      "copy_bytes": 80427,
+      "copy_sha256": "0112b163ba0a50e7af3ddabc97843f552f60d4e22b946fd491e6414259139934",
+      "head_blob_sha256": "0112b163ba0a50e7af3ddabc97843f552f60d4e22b946fd491e6414259139934",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/core/sovereign.py": {
+      "source_bytes": 49149,
+      "source_sha256": "b571b40f0065443ec58277c8c9d85ae19b414e7f391a5e029d11cf175b67db70",
+      "copy_bytes": 48120,
+      "copy_sha256": "8471d4c2ada1807a39f9f3a64538461ae651a1c4abd95cf7b8bf749c49425aa9",
+      "head_blob_sha256": "8471d4c2ada1807a39f9f3a64538461ae651a1c4abd95cf7b8bf749c49425aa9",
+      "byte_identical": false,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/core/comfy.py": {
+      "source_bytes": 16075,
+      "source_sha256": "b64f565e4928ffcf95f53991130bd07d56697294cb3b606e94c8d3e93dac5796",
+      "copy_bytes": 16075,
+      "copy_sha256": "b64f565e4928ffcf95f53991130bd07d56697294cb3b606e94c8d3e93dac5796",
+      "head_blob_sha256": "b64f565e4928ffcf95f53991130bd07d56697294cb3b606e94c8d3e93dac5796",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/config.py": {
+      "source_bytes": 7166,
+      "source_sha256": "6da0e27d65b7abe2c991ce4a9954ad8cb311051b6039fb804e612f4d1e5404f9",
+      "copy_bytes": 7166,
+      "copy_sha256": "6da0e27d65b7abe2c991ce4a9954ad8cb311051b6039fb804e612f4d1e5404f9",
+      "head_blob_sha256": "6da0e27d65b7abe2c991ce4a9954ad8cb311051b6039fb804e612f4d1e5404f9",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "jarvis/__init__.py": {
+      "source_bytes": 542,
+      "source_sha256": "12ad37e20613e00af24b7973cca27701289be01c6ad0d98a7c0f063bc884674f",
+      "copy_bytes": 542,
+      "copy_sha256": "12ad37e20613e00af24b7973cca27701289be01c6ad0d98a7c0f063bc884674f",
+      "head_blob_sha256": "12ad37e20613e00af24b7973cca27701289be01c6ad0d98a7c0f063bc884674f",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "config.toml": {
+      "source_bytes": 19494,
+      "source_sha256": "b1cddce6ee07cc8285b3d6910ad95b65800025b437cc3dc560022f94c9761a2f",
+      "copy_bytes": 19155,
+      "copy_sha256": "e92f73806bfa0c733863f29212fc0aa2f92fb90dd76256b532119c306c0dcb6d",
+      "head_blob_sha256": "e92f73806bfa0c733863f29212fc0aa2f92fb90dd76256b532119c306c0dcb6d",
+      "byte_identical": false,
+      "canonical_identical_to_head": true
+    },
+    "tests/run_all.py": {
+      "source_bytes": 3893,
+      "source_sha256": "ad47881d6f201d8f91c7d8dd4f3624f6f41b1debfcdbb6195897e8ffb334441e",
+      "copy_bytes": 3810,
+      "copy_sha256": "a63edfc365b7f7d37f6eac248fe0d78b4ed20112c0c944eea286b66ddf1f9b24",
+      "head_blob_sha256": "a63edfc365b7f7d37f6eac248fe0d78b4ed20112c0c944eea286b66ddf1f9b24",
+      "byte_identical": false,
+      "canonical_identical_to_head": true
+    },
+    "tests/test_e2e.py": {
+      "source_bytes": 14344,
+      "source_sha256": "e457e2d45b614889d2bd881438e285d74182ddedc163aae5835310691b76bdd5",
+      "copy_bytes": 13986,
+      "copy_sha256": "9ebecee289dd0c8af189bd060eae47fb0fca577dae257168ad064f118e8a0f27",
+      "head_blob_sha256": "9ebecee289dd0c8af189bd060eae47fb0fca577dae257168ad064f118e8a0f27",
+      "byte_identical": false,
+      "canonical_identical_to_head": true
+    },
+    "tests/test_shapes.py": {
+      "source_bytes": 20090,
+      "source_sha256": "f5bd7d8dfaa16b8623302753914fc2b32fac99a1db655ef2cea2d7b6695f066c",
+      "copy_bytes": 20090,
+      "copy_sha256": "f5bd7d8dfaa16b8623302753914fc2b32fac99a1db655ef2cea2d7b6695f066c",
+      "head_blob_sha256": "f5bd7d8dfaa16b8623302753914fc2b32fac99a1db655ef2cea2d7b6695f066c",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "tests/test_reserve.py": {
+      "source_bytes": 55535,
+      "source_sha256": "706332c37ac3c8e52166ec3947205c7847f6d5a07c51e014f53b18fa56d46b85",
+      "copy_bytes": 54469,
+      "copy_sha256": "8384e50fb3fe23e9b24ccdc13e269e95f1a7e8d83fd5eeb6d72fa23d48329b92",
+      "head_blob_sha256": "8384e50fb3fe23e9b24ccdc13e269e95f1a7e8d83fd5eeb6d72fa23d48329b92",
+      "byte_identical": false,
+      "canonical_identical_to_head": true
+    },
+    "launch.pyw": {
+      "source_bytes": 3119,
+      "source_sha256": "13802eba9f6fd3e47b212af3e12c9e2ffa01218146c83dc9f23ded524f693307",
+      "copy_bytes": 3017,
+      "copy_sha256": "135bc0da226a78f2545872f429dd1f3d218867617fe582abeb34a573c4674602",
+      "head_blob_sha256": "135bc0da226a78f2545872f429dd1f3d218867617fe582abeb34a573c4674602",
+      "byte_identical": false,
+      "canonical_identical_to_head": true
+    },
+    "app.py": {
+      "source_bytes": 2154,
+      "source_sha256": "a3f40a2bce6a1b9c37939e5ccbdec7f2bc604ecd475a59924d34d8393afc3b26",
+      "copy_bytes": 2108,
+      "copy_sha256": "ce53a8b0cd09c7c5ab17fa9c655467094ec5019e3462371363a1ed97a8fa4b6b",
+      "head_blob_sha256": "ce53a8b0cd09c7c5ab17fa9c655467094ec5019e3462371363a1ed97a8fa4b6b",
+      "byte_identical": false,
+      "canonical_identical_to_head": true
+    },
+    "Jarvis.bat": {
+      "source_bytes": 204,
+      "source_sha256": "ef23432afbaa61b16383ab479b7a617d02ac3131ab2bace34f1704d0e135b8ba",
+      "copy_bytes": 204,
+      "copy_sha256": "ef23432afbaa61b16383ab479b7a617d02ac3131ab2bace34f1704d0e135b8ba",
+      "head_blob_sha256": "ef23432afbaa61b16383ab479b7a617d02ac3131ab2bace34f1704d0e135b8ba",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "ENGINEERING_RULES.md": {
+      "source_bytes": 4962,
+      "source_sha256": "f3481eae1fd6800cf00d7e007f92aba0495b99942ed6d3fe42ab03f35557766d",
+      "copy_bytes": 4962,
+      "copy_sha256": "f3481eae1fd6800cf00d7e007f92aba0495b99942ed6d3fe42ab03f35557766d",
+      "head_blob_sha256": "f3481eae1fd6800cf00d7e007f92aba0495b99942ed6d3fe42ab03f35557766d",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    },
+    "docs/曙光计划-数字生命承载环境总纲.md": {
+      "source_bytes": 6514,
+      "source_sha256": "a24adf675faf2c3d557113681bbb772b3a7aeadbb29999a4940db5f28e4922ca",
+      "copy_bytes": 6514,
+      "copy_sha256": "a24adf675faf2c3d557113681bbb772b3a7aeadbb29999a4940db5f28e4922ca",
+      "head_blob_sha256": "a24adf675faf2c3d557113681bbb772b3a7aeadbb29999a4940db5f28e4922ca",
+      "byte_identical": true,
+      "canonical_identical_to_head": true
+    }
+  },
+  "untracked_test_harness": {
+    ".uishot/gate_on_verify.py": {
+      "source_sha256": "6330fcec66ab02c7c0b598de1d6fbfd017d5a5e1e08e8c592d5df5f08434f56a",
+      "copy_sha256": "6330fcec66ab02c7c0b598de1d6fbfd017d5a5e1e08e8c592d5df5f08434f56a",
+      "tracked_in_source": false,
+      "note": "untracked historical test harness, copied verbatim into ignored test-copy/.uishot"
+    },
+    ".uishot/l4_probe.py": {
+      "source_sha256": "ec08d78575f89abf78aeab52771ae59342f5b27d7109db53aece983e5c2fdc84",
+      "copy_sha256": "ec08d78575f89abf78aeab52771ae59342f5b27d7109db53aece983e5c2fdc84",
+      "tracked_in_source": false,
+      "note": "untracked historical test harness, copied verbatim into ignored test-copy/.uishot"
+    }
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "os_release": "11",
+    "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+    "gpu_query": "<error:FileNotFoundError:[WinError 2] 系统找不到指定的文件。>",
+    "chrome_version": "<error:FileNotFoundError:[WinError 2] 系统找不到指定的文件。>",
+    "display_resolution_reported_by_wmi": "2560x1440 (AMD Radeon RX 9070 XT, driver 32.0.32029.2010)",
+    "display_resolution_note": "WMI Win32_VideoController; 辅助显示 AMD Radeon(TM) Graphics 32.0.21045.20006"
+  },
+  "four_scope_separation": {
+    "A_owner_baseline": "master @ e0171d8d45b189ed1034cab2a69570ecee786b44 (version string 0.35.8; tag v0.35.8 -> 6be35dc is historical)",
+    "B_developer_active_workspace": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis",
+    "C_independent_test_copy": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\\test-copy",
+    "D_historical_deliverables_and_archives": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver (read-only reference; 5,167 untracked items under deliver/v035/s151/)"
+  }
+}

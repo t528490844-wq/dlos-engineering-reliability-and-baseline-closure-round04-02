@@ -1,0 +1,4 @@
+executable= C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\python.exe
+version= 3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]
+abi= cpython-313
+platform= Windows-11-10.0.26300-SP0

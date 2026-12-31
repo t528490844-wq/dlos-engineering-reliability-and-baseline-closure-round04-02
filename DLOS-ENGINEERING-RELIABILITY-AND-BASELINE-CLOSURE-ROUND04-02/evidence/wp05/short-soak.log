@@ -1,0 +1,5 @@
+instrument: installed
+{"ts": "2026-12-31 21:37:53", "mode": "app", "root_pid": 21436, "gpu_pid": 25088, "gpu": "ANGLE (AMD, AMD Radeon RX 9070 XT (0x00007550) Direct3D11 vs_5_0 ps_5_0, D3D11)", "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"}
+[0.00h] proc: browser:172MB crashpad-handler:14MB gpu-process:135MB utility:49MB utility:24MB renderer:157MB renderer:50MB renderer:51MB renderer:51MB renderer:37MB renderer:52MB renderer:44MB renderer:50MB renderer:44MB utility:25MB gpu=384.4MB
+[0.08h] proc: browser:177MB crashpad-handler:17MB gpu-process:132MB utility:46MB utility:25MB renderer:169MB renderer:38MB utility:35MB utility:26MB gpu=370.7MB
+done {"t": 362.5, "frames": 21874, "sum_ms": 365130.7, "hitches": 109, "samples": 182, "errs": 0}

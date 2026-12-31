@@ -1,0 +1,2069 @@
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_actions.py", line 22, in <module>
+    from jarvis.actions import REGISTRY  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_auth.py", line 10, in <module>
+    from jarvis.security import voice as voice_mod  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_contracts.py", line 26, in <module>
+    from jarvis.brain import Brain  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\brain.py", line 18, in <module>
+    from .actions import REGISTRY
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_static.py", line 13, in <module>
+    from jarvis.server.app import page_for, static_path  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\__init__.py", line 3, in <module>
+    from .app import AppState, build_state, serve
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\app.py", line 23, in <module>
+    from ..actions import REGISTRY
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_memory.py", line 21, in <module>
+    from jarvis.core import AuditLog  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_pipeline.py", line 15, in <module>
+    from jarvis.actions import (  # noqa: E402
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_software.py", line 23, in <module>
+    from jarvis.server.app import build_state, serve  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\__init__.py", line 3, in <module>
+    from .app import AppState, build_state, serve
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\app.py", line 23, in <module>
+    from ..actions import REGISTRY
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_routing.py", line 16, in <module>
+    from jarvis.actions import REGISTRY  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_registry.py", line 26, in <module>
+    from jarvis.contracts import Caps, Chunk, Engine  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\contracts.py", line 36, in <module>
+    from .actions import (  # noqa: F401
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_ws.py", line 31, in <module>
+    from jarvis.contracts import EventBus, EventKind  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\contracts.py", line 36, in <module>
+    from .actions import (  # noqa: F401
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_split.py", line 35, in <module>
+    from jarvis.inference.backends import BackendError, ModelManager  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\inference\__init__.py", line 11, in <module>
+    from .backends import (
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\inference\backends.py", line 26, in <module>
+    from ..contracts import Caps, Chunk, stream_from_text
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\contracts.py", line 36, in <module>
+    from .actions import (  # noqa: F401
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_desktop.py", line 34, in <module>
+    from jarvis.server.app import (                        # noqa: E402
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\__init__.py", line 3, in <module>
+    from .app import AppState, build_state, serve
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\app.py", line 23, in <module>
+    from ..actions import REGISTRY
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_levels.py", line 24, in <module>
+    from jarvis.actions import files as _files  # noqa: F401,E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_degrade.py", line 23, in <module>
+    from jarvis.actions import (  # noqa: E402
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+B3 · 沙箱
+
+  [ok]   cpu limit kills
+  [ok]   cwd
+  [ok]   grandchild dies
+  [ok]   job limits accepted
+  [FAIL] limits clamped in config -> ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+  [ok]   plain command
+  [ok]   stderr captured
+  [ok]   timeout kills
+
+通过 7 / 8
+
+失败项：
+  - limits clamped in config: ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_callid.py", line 34, in <module>
+    from jarvis.actions import files as _files  # noqa: F401,E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_tasks.py", line 38, in <module>
+    from jarvis.actions import files as _files  # noqa: F401,E402  触发注册
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_idempotency.py", line 28, in <module>
+    from jarvis.actions import files as _files  # noqa: F401,E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_orchestrator.py", line 30, in <module>
+    from jarvis.actions import files as _files  # noqa: F401,E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_planner.py", line 31, in <module>
+    from jarvis.actions import files as _files  # noqa: F401,E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_checkpoint.py", line 31, in <module>
+    from jarvis.actions import files as _files  # noqa: F401,E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_parallel.py", line 34, in <module>
+    from jarvis.actions import REGISTRY  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_flags.py", line 26, in <module>
+    from jarvis.core.flags import ALIASES, KNOWN, Flags  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+C1 · 混合检索
+
+  [ok]   accept keyword hits
+  [ok]   accept model number
+  [ok]   accept synonym hits
+  [ok]   alias bidirectional
+  [ok]   alias config extra
+  [ok]   alias does not over expand
+  [ok]   alias expand
+  [ok]   ascii words and numbers
+  [ok]   bm25 alone is not evidence
+  [ok]   cjk bigrams
+  [ok]   cleanup removes from index
+  [ok]   coverage not diluted by aliases
+  [ok]   decay floor
+  [ok]   decay halves at half life
+  [ok]   edit is visible
+  [ok]   empty and punct
+  [ok]   empty query returns empty
+  [ok]   forget removes from index
+  [ok]   fts special words safe
+  [ok]   fullwidth normalized
+  [ok]   index has unigrams
+  [ok]   kinds filter
+  [ok]   limit respected
+  [ok]   long query keeps partial match
+  [ok]   no facts no crash
+  [ok]   no fts still works
+  [ok]   notes are searchable
+  [ok]   old db gets indexed
+  [ok]   old memory ranks lower
+  [ok]   pinned boosts but does not hijack
+  [ok]   reindex is idempotent
+  [ok]   remember then search
+  [ok]   single char falls back
+  [ok]   stats shape
+  [ok]   unrelated returns nothing
+  [ok]   vector space idf
+  [ok]   weight mention grows slowly
+  [ok]   weight override range
+  [ok]   weight pinned wins
+  [ok]   why is readable
+  [ok]   word order does not matter
+
+通过 41 / 41
+全部通过。
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_prewire.py", line 35, in <module>
+    from jarvis.contracts import KNOWN_ROLES, Caps  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\contracts.py", line 36, in <module>
+    from .actions import (  # noqa: F401
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_kws.py", line 30, in <module>
+    from jarvis.security.deps import ensure_deps  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+==================================================================
+A. 插件真跑（node 动态 import shapes/index.js）
+==================================================================
+  PASS  node 能加载 shapes/index.js
+  PASS  六个顶层插件 ID 与顺序  ['stardust', 'energy_core', 'abstract_humanoid', 'nebula', 'ring_ribbon', 'hologram_array']
+  PASS  插件注册表 SHAPE_BY_ID 一致
+  PASS  生成过程无异常
+  PASS  内部形态键 7 个（ring_ribbon 拆 ring/ribbon）  ['stardust', 'energy_core', 'abstract_humanoid', 'nebula', 'ring_ribbon:ring', 'ring_ribbon:ribbon', 'hologram_array']
+  PASS  stardust 生成器返回 Float32Array(N*3)  12000
+  PASS  stardust 位置全部有限且非退化零值  bad=0 zero=0
+  PASS  stardust role ∈ [0,1]
+  PASS  stardust warm 若存在则 ∈ [0,1]  warm=yes
+  PASS  stardust generateTargets 返回 Float32Array(N*3)  12000
+  PASS  stardust MotionProfile 数值合法  {'body': 0, 'core': 0, 'drift': 1, 'flow': 0.55, 'gain': 1}
+  PASS  stardust TransitionRecipe 字段齐全  {'arc': 0.5, 'swirl': 0.34, 'noise': 0.09, 'ySpread': 0.1, 'duration': 0.42}
+  PASS  energy_core 生成器返回 Float32Array(N*3)  12000
+  PASS  energy_core 位置全部有限且非退化零值  bad=0 zero=0
+  PASS  energy_core role ∈ [0,1]
+  PASS  energy_core warm 若存在则 ∈ [0,1]  warm=yes
+  PASS  energy_core generateTargets 返回 Float32Array(N*3)  12000
+  PASS  energy_core MotionProfile 数值合法  {'body': 0, 'core': 1, 'drift': 0.1, 'flow': 0.35, 'gain': 0.55}
+  PASS  energy_core TransitionRecipe 字段齐全  {'arc': 0.34, 'swirl': 0.22, 'noise': 0.06, 'ySpread': 0.05, 'duration': 0.38}
+  PASS  abstract_humanoid 生成器返回 Float32Array(N*3)  12000
+  PASS  abstract_humanoid 位置全部有限且非退化零值  bad=0 zero=0
+  PASS  abstract_humanoid role ∈ [0,1]
+  PASS  abstract_humanoid warm 若存在则 ∈ [0,1]  warm=yes
+  PASS  abstract_humanoid generateTargets 返回 Float32Array(N*3)  12000
+  PASS  abstract_humanoid MotionProfile 数值合法  {'body': 1, 'core': 0, 'drift': 0.03, 'flow': 0.95, 'gain': 0.95}
+  PASS  abstract_humanoid TransitionRecipe 字段齐全  {'arc': 0.42, 'swirl': 0.26, 'noise': 0.07, 'ySpread': 0.1, 'duration': 0.42}
+  PASS  nebula 生成器返回 Float32Array(N*3)  12000
+  PASS  nebula 位置全部有限且非退化零值  bad=0 zero=0
+  PASS  nebula role ∈ [0,1]
+  PASS  nebula warm 若存在则 ∈ [0,1]  warm=yes
+  PASS  nebula generateTargets 返回 Float32Array(N*3)  12000
+  PASS  nebula MotionProfile 数值合法  {'body': 0, 'core': 0, 'drift': 0.34, 'flow': 0.72, 'gain': 0.92}
+  PASS  nebula TransitionRecipe 字段齐全  {'arc': 0.48, 'swirl': 0.36, 'noise': 0.1, 'ySpread': 0.1, 'duration': 0.46}
+  PASS  ring_ribbon:ring 生成器返回 Float32Array(N*3)  12000
+  PASS  ring_ribbon:ring 位置全部有限且非退化零值  bad=0 zero=0
+  PASS  ring_ribbon:ring role ∈ [0,1]
+  PASS  ring_ribbon:ring warm 若存在则 ∈ [0,1]  warm=yes
+  PASS  ring_ribbon:ring generateTargets 返回 Float32Array(N*3)  12000
+  PASS  ring_ribbon:ring MotionProfile 数值合法  {'body': 0, 'core': 0, 'drift': 0.16, 'flow': 0.3, 'gain': 1}
+  PASS  ring_ribbon:ring TransitionRecipe 字段齐全  {'arc': 0.54, 'swirl': 0.36, 'noise': 0.09, 'ySpread': 0.1, 'duration': 0.5}
+  PASS  ring_ribbon:ribbon 生成器返回 Float32Array(N*3)  12000
+  PASS  ring_ribbon:ribbon 位置全部有限且非退化零值  bad=0 zero=0
+  PASS  ring_ribbon:ribbon role ∈ [0,1]
+  PASS  ring_ribbon:ribbon warm 若存在则 ∈ [0,1]  warm=yes
+  PASS  ring_ribbon:ribbon generateTargets 返回 Float32Array(N*3)  12000
+  PASS  ring_ribbon:ribbon MotionProfile 数值合法  {'body': 0, 'core': 0, 'drift': 0.26, 'flow': 0.55, 'gain': 0.92}
+  PASS  ring_ribbon:ribbon TransitionRecipe 字段齐全  {'arc': 0.58, 'swirl': 0.42, 'noise': 0.11, 'ySpread': 0.12, 'duration': 0.5}
+  PASS  hologram_array 生成器返回 Float32Array(N*3)  12000
+  PASS  hologram_array 位置全部有限且非退化零值  bad=0 zero=0
+  PASS  hologram_array role ∈ [0,1]
+  PASS  hologram_array warm 若存在则 ∈ [0,1]  warm=yes
+  PASS  hologram_array generateTargets 返回 Float32Array(N*3)  12000
+  PASS  hologram_array MotionProfile 数值合法  {'body': 0, 'core': 0, 'drift': 0.18, 'flow': 0.5, 'gain': 0.94}
+  PASS  hologram_array TransitionRecipe 字段齐全  {'arc': 0.3, 'swirl': 0.2, 'noise': 0.07, 'ySpread': 0.06, 'duration': 0.44}
+  PASS  ring_ribbon:ring 声明 L2 轨道层  [{'layer': 'L2', 'kind': 'orbit_ring'}]
+  PASS  ring_ribbon:ribbon 声明 L2 轨道层  [{'layer': 'L2', 'kind': 'ribbon_loop'}]
+  PASS  hologram_array 声明 L4 holo_card（L3/L4 联动）  [{'layer': 'L4', 'kind': 'holo_card'}, {'layer': 'L2', 'kind': 'circuit_lines'}]
+  PASS  ring 的暖色权重覆盖主环（warm 非空）
+  PASS  ribbon 的暖色权重覆盖金股/节点（warm 非空）
+
+==================================================================
+B. 变体路由 / 旧名兼容
+==================================================================
+  PASS  ring_ribbon + spin_to_ring → ring_ribbon:ring  ring_ribbon:ring
+  PASS  ring_ribbon + speak_emphasize → ring_ribbon:ribbon  ring_ribbon:ribbon
+  PASS  ring_ribbon + present_expand → ring_ribbon:ribbon  ring_ribbon:ribbon
+  PASS  旧名 ring → ring_ribbon:ring  ring_ribbon:ring
+  PASS  旧名 ribbon → ring_ribbon:ribbon  ring_ribbon:ribbon
+  PASS  旧名 idle → stardust  stardust
+  PASS  旧名 humanoid → abstract_humanoid  abstract_humanoid
+  PASS  内部键原样通过  ring_ribbon:ribbon
+  PASS  未知形态 → null
+  PASS  splitFormKey('ring_ribbon:ribbon')  {'shapeId': 'ring_ribbon', 'variant': 'ribbon'}
+  PASS  splitFormKey('stardust')  {'shapeId': 'stardust', 'variant': None}
+  PASS  ring_ribbon.resolveVariant(spin_to_ring)=ring
+  PASS  ring_ribbon.resolveVariant(speak_emphasize)=ribbon
+
+==================================================================
+C. 形态不写死在引擎里（静态约束）
+==================================================================
+  PASS  echo.js 不含任何 build* 形态生成器
+  PASS  echo.js 不按名字硬编码形态表（无 formCache.idle 等）
+  PASS  echo.js 通过 SHAPES 注册表循环装配
+  PASS  echo.js 读取插件配方 getTransitionRecipe
+  PASS  echo.js 读取插件层声明 getVisualLayers
+  PASS  echo.js 读取插件运动画像 getMotionProfile
+  PASS  echo.js 用 resolveFormKey 解析顶层 ID/子形态
+  PASS  echo.js 不含隐藏/显示切换（R2：无双槽之外的开关）
+  PASS  echo.js 保留两槽 Morph 写入 aA/aB
+  PASS  PRESENTATION 缺省形态不是人形（决策 1）
+  PASS  stardust.js 不触碰渲染器/几何体/合成器/DOM（R1/R7）
+  PASS  stardust.js 只 import base.js
+  PASS  stardust.js 不新增 draw call / 着色器
+  PASS  energy_core.js 不触碰渲染器/几何体/合成器/DOM（R1/R7）
+  PASS  energy_core.js 只 import base.js
+  PASS  energy_core.js 不新增 draw call / 着色器
+  PASS  abstract_humanoid.js 不触碰渲染器/几何体/合成器/DOM（R1/R7）
+  PASS  abstract_humanoid.js 只 import base.js
+  PASS  abstract_humanoid.js 不新增 draw call / 着色器
+  PASS  nebula.js 不触碰渲染器/几何体/合成器/DOM（R1/R7）
+  PASS  nebula.js 只 import base.js
+  PASS  nebula.js 不新增 draw call / 着色器
+  PASS  ring_ribbon.js 不触碰渲染器/几何体/合成器/DOM（R1/R7）
+  PASS  ring_ribbon.js 只 import base.js
+  PASS  ring_ribbon.js 不新增 draw call / 着色器
+  PASS  hologram_array.js 不触碰渲染器/几何体/合成器/DOM（R1/R7）
+  PASS  hologram_array.js 只 import base.js
+  PASS  hologram_array.js 不新增 draw call / 着色器
+  PASS  base.js 不含渲染/DOM 依赖
+  PASS  index.js 导出 SHAPES / SHAPE_BY_ID / LEGACY / resolveFormKey / splitFormKey
+  PASS  index.js 的 LEGACY 覆盖 ring / ribbon / idle / humanoid
+
+==================================================================
+D. 主舞台（index.html / stage.js）：形态栏 + 六步演示 + 空间切换
+==================================================================
+  PASS  主舞台形态栏 7 个按钮 = 7 个内部形态键  ['stardust', 'energy_core', 'abstract_humanoid', 'nebula', 'ring_ribbon:ring', 'ring_ribbon:ribbon', 'hologram_array']
+  PASS  六步主演示 7 节点序列与冻结决策一致  [('DORMANT', 'stardust'), ('LISTENING', 'energy_core'), ('SPEAKING', 'abstract_humanoid'), ('MORPHING', 'nebula'), ('MORPHING', 'ring_ribbon:ring'), ('SPEAKING', 'abstract_humanoid'), ('DORMANT', 'stardust')]
+  PASS  主演示不含 ribbon（ribbon 单独调用）
+  PASS  stage.js 监听 lifeform.state_changed 同步 HUD
+  PASS  stage.js 的 LIFE 接口暴露 form()（ribbon 分支可独立调用）
+  PASS  主舞台默认空间为 life（body[data-space="life"]）
+  PASS  主舞台含三空间切换按钮
+  PASS  主舞台含汇报全息卡 #report（非调试框）
+  PASS  主舞台复用旧工作台页面（管家空间）
+  PASS  确认弹窗 #confirmLayer 仍在主舞台页内
+  PASS  主舞台不再加载旧的独立页脚本（无 life.html）
+  PASS  stage.css 把确认弹窗 z-index 抬到 700（高于舞台全部元素）
+  PASS  stage.css 无任何舞台元素 z-index ≥ 600  [1, 2, 3, 20, 22, 23, 24, 26, 30, 40, 700]
+
+==================================================================
+E. v0.35.1 返工：人形确定性 / 档位预算 / 线层 / 全息卡 / 亮度封顶
+==================================================================
+  PASS  abstract_humanoid 同 seed 生成完全一致（稳态确定性）
+  PASS  abstract_humanoid 不同 seed 生成不同（seed 生效）  8463
+  PASS  人形粒子预算：主体 52–60% / 星海 26–30%  body=0.55 sea=0.295
+  PASS  人形档位齐全（轮廓/结构/内部/节点/流动/星海均有粒子）  [0, 0.177, 0.283, 0.151, 0.002, 0.091, 0.295]
+  PASS  金色粒子全部落在能量节点档（tier=4）  7
+  PASS  abstract_humanoid 声明 calm=1 / flowGate=1 / goldK<0.6（稳态锁 + 金粒压暗）  calm=1 flowGate=1 goldK=0.4
+  PASS  abstract_humanoid 声明 L2 neural_filaments（3–5 条内部流丝）  ['L2:neural_filaments'] n=5
+  PASS  hologram_array 声明 L4 holo_card + L2 circuit_lines  ['L4:holo_card', 'L2:circuit_lines']
+  PASS  hologram_array 7 张卡片、id 齐全、有前后景深（z 不全相同）  ['report', 'model', 'security', 'memory', 'tasks', 'system', 'voice']
+  PASS  hologram_array 卡片带锚点（光线连接点）
+  PASS  hologram_array 电路光线 14 条（7 卡 × 2 锚点）  14
+  PASS  echo.js 只有 1 个 LineSegments（L2 线层，draw call 最多 +1）
+  PASS  echo.js 保留 renderer.info 统计 draw call
+  PASS  echo.js 稳态 uniforms：uCalm / uFlowGate / uGoldK / uStagger
+  PASS  echo.js 稳态锁 bodyGate 与逐粒子错峰 pm 存在
+  PASS  echo.js Bloom 阈值 0.62 / 强度 0.92 / 动态强度封顶 1.60
+  PASS  echo.js 提供 ECHO.project（L4 卡片投影对齐）
+  PASS  index.html 加载 holo.css / holo.js 并含 #holoCards 容器
+  PASS  holo.js 读 ECHO.layers() 的 L4 holo_card 并用 ECHO.project 定位
+  PASS  holo.css 全息卡层 z-index 24（< 600，低于汇报卡/确认层）
+  PASS  holo.css 管家空间隐藏全息卡
+  PASS  stage.js 六步演示：人形稳态保持 ≥ 4s（禁止频繁横跳）  [0, 2000, 5400, 12600, 15400, 18200, 22400]
+
+  test_shapes: 全部通过
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_reserve.py", line 31, in <module>
+    from jarvis.core.comfy import (  # noqa: E402
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+Traceback (most recent call last):
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "E:\0\pydeps\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "E:\0\pydeps\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\tests\test_e2e.py", line 29, in <module>
+    from jarvis.server.app import build_state, serve  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\__init__.py", line 3, in <module>
+    from .app import AppState, build_state, serve
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\server\app.py", line 23, in <module>
+    from ..actions import REGISTRY
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\actions\__init__.py", line 12, in <module>
+    from ..core.policy import Risk
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\__init__.py", line 7, in <module>
+    from .audit import AuditLog, AuditRecord
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\core\audit.py", line 38, in <module>
+    from ..security import dpapi
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\__init__.py", line 19, in <module>
+    from .gate import Gate, GateError, Session
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\gate.py", line 21, in <module>
+    from . import face as face_mod
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\test-copy\jarvis\security\face.py", line 32, in <module>
+    import numpy as np  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^
+  File "E:\0\pydeps\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "E:\0\pydeps\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "E:\0\pydeps\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-312' or the platform 'win32':
+
+  * _multiarray_umath.cp313-win_amd64.lib
+  * _multiarray_umath.cp313-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.12 from "E:\9\ai-venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.5"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+
+========================================================
+  test_actions.py
+========================================================
+
+========================================================
+  test_auth.py
+========================================================
+
+========================================================
+  test_contracts.py
+========================================================
+
+========================================================
+  test_static.py
+========================================================
+
+========================================================
+  test_memory.py
+========================================================
+
+========================================================
+  test_pipeline.py
+========================================================
+
+========================================================
+  test_software.py
+========================================================
+
+========================================================
+  test_routing.py
+========================================================
+
+========================================================
+  test_registry.py
+========================================================
+
+========================================================
+  test_ws.py
+========================================================
+
+========================================================
+  test_split.py
+========================================================
+
+========================================================
+  test_desktop.py
+========================================================
+
+========================================================
+  test_levels.py
+========================================================
+
+========================================================
+  test_degrade.py
+========================================================
+
+========================================================
+  test_sandbox.py
+========================================================
+
+========================================================
+  test_callid.py
+========================================================
+
+========================================================
+  test_tasks.py
+========================================================
+
+========================================================
+  test_idempotency.py
+========================================================
+
+========================================================
+  test_orchestrator.py
+========================================================
+
+========================================================
+  test_planner.py
+========================================================
+
+========================================================
+  test_checkpoint.py
+========================================================
+
+========================================================
+  test_parallel.py
+========================================================
+
+========================================================
+  test_flags.py
+========================================================
+
+========================================================
+  test_retrieval.py
+========================================================
+
+========================================================
+  test_prewire.py
+========================================================
+
+========================================================
+  test_kws.py
+========================================================
+
+========================================================
+  test_shapes.py
+========================================================
+
+========================================================
+  test_reserve.py
+========================================================
+
+========================================================
+  test_e2e.py
+========================================================
+
+========================================================
+  27 个测试文件失败

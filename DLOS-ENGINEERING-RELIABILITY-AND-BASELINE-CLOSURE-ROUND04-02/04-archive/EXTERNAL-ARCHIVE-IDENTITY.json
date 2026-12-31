@@ -1,0 +1,12 @@
+{
+  "schema": "dlos.engineering-reliability.round04-02.external-archive-identity.v1",
+  "generated_utc": "2026-12-31T13:52:08.297256+00:00",
+  "archive_name": "DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02.zip",
+  "archive_path": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\\04-archive\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02.zip",
+  "archive_size_bytes": 129694,
+  "archive_sha256": "e29c939cd53cfae72fe01a1d7109aadbde58bd28096e43565d8c1ef0b1f5192c",
+  "member_count": 45,
+  "directory_entry_count": 0,
+  "self_reference": false,
+  "note": "ZIP SHA-256 intentionally stored only outside the archive to avoid circular hash dependency; test-copy/ (990 MB full git clone) excluded."
+}

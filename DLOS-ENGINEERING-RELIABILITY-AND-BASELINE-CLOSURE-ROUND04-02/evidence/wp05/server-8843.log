@@ -1,0 +1,28 @@
+[ WARN:0@4.607] global cap.cpp:477 open VIDEOIO(DSHOW): backend is generally available but can't be used to capture by index
+[ WARN:0@4.607] global cap.cpp:477 open VIDEOIO(DSHOW): backend is generally available but can't be used to capture by index
+[ WARN:0@4.607] global cap.cpp:477 open VIDEOIO(DSHOW): backend is generally available but can't be used to capture by index
+[ WARN:1@14.929] global cap.cpp:477 open VIDEOIO(DSHOW): backend is generally available but can't be used to capture by index
+[ WARN:1@14.929] global cap.cpp:477 open VIDEOIO(DSHOW): backend is generally available but can't be used to capture by index
+[ WARN:1@14.929] global cap.cpp:477 open VIDEOIO(DSHOW): backend is generally available but can't be used to capture by index
+  [语音] ASR：online
+  [语音] TTS：pywin32 / Microsoft Huihui Desktop - Chinese (Simplified)
+  [语音] 离线唤醒：ok · 4 个词
+  [语音] 采集：remote · 模式：vad · 唤醒词：贾维斯/小贾/回声/艾可/Echo
+  [警告] 审计链校验未通过：第 104 行的 prev 与上一条不衔接（中间有记录被删或换序）
+==============================================================
+  JARVIS 0.35.8  ·  全本地 · 潮汐主题 · 独立复核 · 防篡改审计 · 可撤销
+==============================================================
+  界面地址 : http://127.0.0.1:8843/
+  进程模型 : 单进程（Core 自己管模型）
+  推理后端 : llamacpp-server  (子进程托管 · 端口 65176)
+  模型角色 : chat / extract
+             · Qwen3-8B               chat/extract
+  已加载   : Qwen3-8B-Q4_K_M.gguf  ctx=32768  ngl=99
+  模型目录 : E:\Jarvis\models  (2 个)
+  数据目录 : E:\Jarvis\data
+  身份状态 : 已初始化
+  解锁策略 : password  (只验密码)
+  动作数量 : 19
+==============================================================
+  按 Ctrl+C 退出
+  [WS] 127.0.0.1:50466 断开：ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。

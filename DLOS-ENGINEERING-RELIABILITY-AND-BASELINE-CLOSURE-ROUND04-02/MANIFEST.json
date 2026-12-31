@@ -1,0 +1,323 @@
+{
+  "schema": "dlos.engineering-reliability.round04-02.manifest.v1",
+  "task_id": "DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02",
+  "generated_utc": "2026-12-31T13:52:08.154478+00:00",
+  "test_code_identity": {
+    "branch": "master",
+    "head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+    "version_string": "0.35.8",
+    "historical_tag": "v0.35.8",
+    "historical_tag_commit": "6be35dc0552ed5daf01a59b7eec2023b00fc3d7f"
+  },
+  "identity_chain": {
+    "type": "strict-DAG",
+    "order": [
+      "12 reports + evidence files",
+      "SHA256SUMS.txt",
+      "MANIFEST.json (self sha256=null)",
+      "external ZIP sidecar"
+    ],
+    "self_reference": true,
+    "archive_sha256": null,
+    "archive_note": "Final ZIP is stored in 04-archive/ outside the archive; its SHA-256 is recorded only in external identity."
+  },
+  "counts": {
+    "readable_reports": 12,
+    "verification_files": 2,
+    "deliverable_files": 14,
+    "evidence_files": 32,
+    "sha256sums_entries": 44,
+    "manifest_verified_entries": 45
+  },
+  "verification_summary": {
+    "full_regression": "29/29 PASS (run3, HEAD e0171d8, Python 3.13.14)",
+    "formal_gate": "14/14 PASS (isolated require_auth=true)",
+    "l4_probe": "16/16 PASS",
+    "startup_single_instance": "CONFIRMED_FALSE_NEGATIVE; duplicate launch WinError 10048",
+    "stability_3x8h": "NOT_EXECUTED",
+    "short_observation": "362.5 s, 182 page samples, NOT an 8h cycle",
+    "production_code_modified": false,
+    "safety_switches_modified": false
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "category": "report",
+      "bytes": 5623,
+      "sha256": "7ca6bccd753e7770034534653e55a7b0e14d28f526b07a34ede134442c73b403"
+    },
+    {
+      "path": "ENGINEERING-IDENTITY-AND-TEST-BASELINE.md",
+      "category": "report",
+      "bytes": 5158,
+      "sha256": "ab5bf873480bc8f4810637ac31ab509b88490adedfe24fb5fea705be1aaafd95"
+    },
+    {
+      "path": "FULL-REGRESSION-REPORT.md",
+      "category": "report",
+      "bytes": 4290,
+      "sha256": "e8df103cc3fb9d77217969f1c7962449f549bf3f34cb8fbfe4869b593a9c996a"
+    },
+    {
+      "path": "FORMAL-GATE-VERIFICATION.md",
+      "category": "report",
+      "bytes": 3773,
+      "sha256": "8e6f4a04b7645de14d246d2c3d842ee86c2924c25169608ee693a6264ac0aabe"
+    },
+    {
+      "path": "STARTUP-AND-SINGLE-INSTANCE-VERIFICATION.md",
+      "category": "report",
+      "bytes": 3806,
+      "sha256": "961c5a752c3985290397602760ea3c31dc58fbd1ee8bdb90d11112302631abbc"
+    },
+    {
+      "path": "STABILITY-AND-RESOURCE-OBSERVATION-REPORT.md",
+      "category": "report",
+      "bytes": 4294,
+      "sha256": "59cb042fb27605535327ca3fd1a4e8fa1a8e07c7f309541583c5c6b324286d61"
+    },
+    {
+      "path": "PURGE-AUTHORIZATION-BOUNDARY-AUDIT.md",
+      "category": "report",
+      "bytes": 4060,
+      "sha256": "757558264149e794ec88a100387914072307f1502d95e0e2e2c2d8edac699f92"
+    },
+    {
+      "path": "COMFYUI-SECURITY-STATUS-REASSESSMENT.md",
+      "category": "report",
+      "bytes": 4413,
+      "sha256": "3a3fee7a3c0d0b4126dbfcb223456c8443ce1ce3f0e51ef795f2bbd381fac834"
+    },
+    {
+      "path": "PRODUCTION-CONFIGURATION-AND-SECURITY-BASELINE.md",
+      "category": "report",
+      "bytes": 3874,
+      "sha256": "7d35dbd86b9042cd182ec992935718a123b12da1865c4ab9d1259d667684ffd7"
+    },
+    {
+      "path": "DEFECT-AND-EVIDENCE-REGISTER.md",
+      "category": "report",
+      "bytes": 13096,
+      "sha256": "c030c33099e1df7bd07f6c677fe1375e2903e18e7af8c25e219a8a35cf487718"
+    },
+    {
+      "path": "FIX-PROPOSALS-AND-AUTHORIZATION-REQUESTS.md",
+      "category": "report",
+      "bytes": 6849,
+      "sha256": "a72bdaf0bf1c89b9ea517d8343164afa4c46a88a104fb83febbee34b1e5065c1"
+    },
+    {
+      "path": "RISK-DEPENDENCY-AND-RETEST-PLAN.md",
+      "category": "report",
+      "bytes": 4486,
+      "sha256": "58e8d7043f46325500b91da5133b17ea1bb4dedda60c3d63a0e535ce560e3dca"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "category": "checksum",
+      "bytes": 4439,
+      "sha256": "d2e0671dd91d0a882002e308eb75d129ac93f560bb2354e86afd4bf60ddc53d5"
+    },
+    {
+      "path": "evidence/scripts/analyze_short_soak.py",
+      "category": "evidence",
+      "bytes": 5412,
+      "sha256": "ae279ebebbffdcd51af64bf43da611771ff79850c70bea4960740ed693f4742a"
+    },
+    {
+      "path": "evidence/scripts/build_manifest.py",
+      "category": "evidence",
+      "bytes": 4241,
+      "sha256": "ec1064d95ec83366c33845a84dbee5735ea6a10d0a1b25d6c8620148fd9a4829"
+    },
+    {
+      "path": "evidence/scripts/build_zip.py",
+      "category": "evidence",
+      "bytes": 2341,
+      "sha256": "f9b8b2b94d295055e8a43008a23d4fce1e887b4e04dce4a3b6ec379a2be7b8d8"
+    },
+    {
+      "path": "evidence/scripts/collect_wp01.py",
+      "category": "evidence",
+      "bytes": 6936,
+      "sha256": "0f30397eae940b1bff8acae213bad2881bb2d5e88689c7b70df355d6d10d1163"
+    },
+    {
+      "path": "evidence/scripts/gate_on_verify.py",
+      "category": "evidence",
+      "bytes": 13423,
+      "sha256": "6330fcec66ab02c7c0b598de1d6fbfd017d5a5e1e08e8c592d5df5f08434f56a"
+    },
+    {
+      "path": "evidence/scripts/l4_probe.py",
+      "category": "evidence",
+      "bytes": 16143,
+      "sha256": "ec08d78575f89abf78aeab52771ae59342f5b27d7109db53aece983e5c2fdc84"
+    },
+    {
+      "path": "evidence/scripts/wp04_startup_test.py",
+      "category": "evidence",
+      "bytes": 9263,
+      "sha256": "1b062f5e4e3cf294f141c4792c954e273445c049a6078e3323ee9f0aac6f5d27"
+    },
+    {
+      "path": "evidence/wp01/identity.json",
+      "category": "evidence",
+      "bytes": 14477,
+      "sha256": "a6f4565fb21aea10a17eae4416090e11ae85daacb4c5a4ec720dcf9855c7fc73"
+    },
+    {
+      "path": "evidence/wp02/full-regression-run1.log",
+      "category": "evidence",
+      "bytes": 108875,
+      "sha256": "1a5ab6b679080afec6e9c954012cce5924451ccd21f8812c7e334eb22c090a36"
+    },
+    {
+      "path": "evidence/wp02/full-regression-run2.log",
+      "category": "evidence",
+      "bytes": 109015,
+      "sha256": "b8dea203b275d34efebe91182fb543bae4cbe790ba448bd5c3b47961ce1c5cbe"
+    },
+    {
+      "path": "evidence/wp02/full-regression-run3.log",
+      "category": "evidence",
+      "bytes": 66387,
+      "sha256": "287f54d83da857abcb71cf296bef51be505aaa194dbf94c3d6353efde79e8e65"
+    },
+    {
+      "path": "evidence/wp02/interpreter-verification.txt",
+      "category": "evidence",
+      "bytes": 224,
+      "sha256": "61977c03a287d48d928ec790614043a5646395eeecf200189b2cad50217d3e33"
+    },
+    {
+      "path": "evidence/wp02/run-meta.txt",
+      "category": "evidence",
+      "bytes": 121,
+      "sha256": "91c86462399e389d8e127b0266ec94f6f83b4bd66accd71374a9a031d83d3ae4"
+    },
+    {
+      "path": "evidence/wp02/run2-meta.txt",
+      "category": "evidence",
+      "bytes": 132,
+      "sha256": "c5a995f5d38c551f2250788bada5b66d66c7f56d87774c0435eff4175a67c40a"
+    },
+    {
+      "path": "evidence/wp02/run3-meta.txt",
+      "category": "evidence",
+      "bytes": 87,
+      "sha256": "f77b1ae2a2e5f29a63f18a51adca768832ce64f1af6f34f03a2e6046635dd4d2"
+    },
+    {
+      "path": "evidence/wp03/formal-gate-run1.log",
+      "category": "evidence",
+      "bytes": 2834,
+      "sha256": "e400271b0477150a9c11e058d62250173f2014408d69825491053bc337bc54df"
+    },
+    {
+      "path": "evidence/wp03/run-meta.txt",
+      "category": "evidence",
+      "bytes": 74,
+      "sha256": "16dff4d575981e1b04f3f4ca1cf4855fb18fef60707853ae2ff26fe0c430fdc0"
+    },
+    {
+      "path": "evidence/wp04/app-after-duplicate.log",
+      "category": "evidence",
+      "bytes": 5808,
+      "sha256": "f3edbfa69e2373e2057edf6f8cc01473c2418a393f458cafaa2f6b2b2a3a510d"
+    },
+    {
+      "path": "evidence/wp04/app-after-shutdown.log",
+      "category": "evidence",
+      "bytes": 5808,
+      "sha256": "f3edbfa69e2373e2057edf6f8cc01473c2418a393f458cafaa2f6b2b2a3a510d"
+    },
+    {
+      "path": "evidence/wp04/app-final.log",
+      "category": "evidence",
+      "bytes": 7031,
+      "sha256": "c60a8ca6de842927957b964502ee71de300914d0ef3a58318c29d500d7c4a57e"
+    },
+    {
+      "path": "evidence/wp04/run2-app-after-duplicate.log",
+      "category": "evidence",
+      "bytes": 8999,
+      "sha256": "2918cf369300850e95a15f686603a9cd09d18fa33ec0848ae8f8e185d5233e3a"
+    },
+    {
+      "path": "evidence/wp04/run2-app-after-shutdown.log",
+      "category": "evidence",
+      "bytes": 8999,
+      "sha256": "2918cf369300850e95a15f686603a9cd09d18fa33ec0848ae8f8e185d5233e3a"
+    },
+    {
+      "path": "evidence/wp04/run2-app-final.log",
+      "category": "evidence",
+      "bytes": 12102,
+      "sha256": "fa69ce87b5c191706adbc13097ff7bd3e85f9571d6cf9241172bb69c41775c8c"
+    },
+    {
+      "path": "evidence/wp04/run2-startup-test.json",
+      "category": "evidence",
+      "bytes": 5532,
+      "sha256": "51ff0783b7f55cf29d2cc001a7df41be4dded320e645739d2559d5c64b2ef6ea"
+    },
+    {
+      "path": "evidence/wp04/startup-test.json",
+      "category": "evidence",
+      "bytes": 5531,
+      "sha256": "b0bac93161a82f72fe0abecd07a1070d786c17d2cbc87ba57f9477f30a98e7cd"
+    },
+    {
+      "path": "evidence/wp05/r402-short-leak.jsonl",
+      "category": "evidence",
+      "bytes": 31141,
+      "sha256": "f6e68b2cae1e45453086dec13f676470653e92fd9b053f79daafb5ebe91991e6"
+    },
+    {
+      "path": "evidence/wp05/server-8843.log",
+      "category": "evidence",
+      "bytes": 2037,
+      "sha256": "3a53a1409a4af947087f9c7dfdf4a6876dd4891168530a37e9aba8183e5e3bf4"
+    },
+    {
+      "path": "evidence/wp05/short-soak-analysis.json",
+      "category": "evidence",
+      "bytes": 2909,
+      "sha256": "a816e4a9c77b67506b23a98253439db9120194dd4883873af714bbce166fee3e"
+    },
+    {
+      "path": "evidence/wp05/short-soak-meta.txt",
+      "category": "evidence",
+      "bytes": 74,
+      "sha256": "6013a2bf0caf8a662efe5f8677943411bd3961db7bfc6e3476d8dccacb0e9ca2"
+    },
+    {
+      "path": "evidence/wp05/short-soak.log",
+      "category": "evidence",
+      "bytes": 847,
+      "sha256": "6e47d48e454489f4d289f90769ec3f799832918d1baf0f408c7575c679cf153d"
+    },
+    {
+      "path": "evidence/wp06/l4-probe-20261231-134535.json",
+      "category": "evidence",
+      "bytes": 3299,
+      "sha256": "dd02fab5614dd173936524f0324f11c4f4b24b050e0955c2b9916dc27f5d031e"
+    },
+    {
+      "path": "evidence/wp06/l4-probe.log",
+      "category": "evidence",
+      "bytes": 2505,
+      "sha256": "aec3270ec2aaed938d0afa2e214eebe09c61c62e4f72c1fe231f9c3108d5d3ad"
+    },
+    {
+      "path": "MANIFEST.json",
+      "category": "self",
+      "bytes": null,
+      "sha256": null,
+      "self_reference": true,
+      "note": "Self hash intentionally null to avoid circular hash dependency."
+    }
+  ],
+  "stop_condition": "Deliver complete report package, then stop; await GPT independent review and Owner decision. No production fix implemented."
+}
